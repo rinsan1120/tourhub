@@ -213,7 +213,7 @@
                     node.childNodes.forEach(child => appendText(child, target));
                 }
                 parsed.body.childNodes.forEach(node => appendText(node, body));
-            } else body.textContent = text;
+            } else body.append(buildLinkifiedDescription(text));
             copy.append(body); description.remove();
         }
         place.replaceChildren(copy);

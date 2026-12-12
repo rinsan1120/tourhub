@@ -723,6 +723,35 @@ function scheduleMapDescriptionPosition() {
     if (descriptionPositionFrame !== null) return;
     descriptionPositionFrame = requestAnimationFrame(() => { descriptionPositionFrame = null; positionMapDescription(); });
 }
+const DESCRIPTION_URL_PATTERN = /https?:\/\/[^\s<>"']+/g;
+const DESCRIPTION_URL_TRAILING_PATTERN = /[。、)）」】]+$/;
+function splitDescriptionByUrl(text) {
+    const source = String(text ?? '');
+    const parts = [];
+    let lastIndex = 0;
+    const pushText = value => { if (value) parts.push({ type: 'text', value }); };
+    for (const match of source.matchAll(DESCRIPTION_URL_PATTERN)) {
+        const url = match[0].replace(DESCRIPTION_URL_TRAILING_PATTERN, '');
+        if (!/^https?:\/\/./.test(url)) continue;
+        pushText(source.slice(lastIndex, match.index));
+        parts.push({ type: 'url', value: url });
+        lastIndex = match.index + url.length;
+    }
+    pushText(source.slice(lastIndex));
+    return parts;
+}
+function buildLinkifiedDescription(text) {
+    const fragment = document.createDocumentFragment();
+    splitDescriptionByUrl(text).forEach(part => {
+        if (part.type === 'url') {
+            const link = document.createElement('a');
+            link.href = part.value; link.target = '_blank'; link.rel = 'noopener noreferrer';
+            link.textContent = part.value;
+            fragment.append(link);
+        } else fragment.append(part.value);
+    });
+    return fragment;
+}
 function openMapDescription(trigger) {
     closeMapDescription();
     const layer = ensureMapDescriptionLayer();
@@ -733,7 +762,7 @@ function openMapDescription(trigger) {
     const categoryNode = layer.querySelector('.map-description-category');
     categoryNode.textContent = category;
     categoryNode.hidden = !category;
-    layer.querySelector('.map-description-body').textContent = trigger.dataset.description || '';
+    layer.querySelector('.map-description-body').replaceChildren(buildLinkifiedDescription(trigger.dataset.description || ''));
     layer.hidden = false;
     positionMapDescription();
     map.on('move', scheduleMapDescriptionPosition);
