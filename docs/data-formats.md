@@ -293,3 +293,28 @@ https://api.open-meteo.com/v1/forecast
 - レイヤー名変更は `layerGroups`、凡例、ポップアップ、表示制御に影響します。
 - `link.txt` と `drawer-links.txt` はリンク名にHTMLを許容しているため、表示上の影響を確認してください。
 - `umap_backup_map.umap` と `P35-18_Roadside_Station.geojson` は手作業編集禁止です。正規マスタによるファイル全体の置換後に形式検証を行ってください。
+
+## 11. `rv-park.geojson`
+
+RVパークレイヤー（`conf/rv-park.js`）が読み込む GeoJSON です。
+
+- 生成元: `tools/fetch_rv_parks.py`。日本RV協会公式ポータル（web.rv-park.jp）から収集します。再実行すると最新の内容に更新されます。
+- 手編集禁止です。更新はスクリプトを再実行してファイル全体を置き換えます。
+- 形式: `FeatureCollection`。各 Feature は `Point` ジオメトリ（`[lng, lat]`）と次の `properties` を持ちます。
+
+| プロパティ | 型 | 内容 |
+| --- | --- | --- |
+| `id` | 数値 | 公式ポータル上の施設ID |
+| `name` | 文字列 | 施設名 |
+| `prefecture` | 文字列 | 都道府県 |
+| `address` | 文字列 | 住所 |
+| `fee_from` | 数値（円）/ null | 料金の下限 |
+| `fee_text` | 文字列（空可） | 料金の補足テキスト（改行を含む場合あり） |
+| `power` | 真偽 | 電源の有無 |
+| `trash` | 真偽 | ゴミ処理の可否 |
+| `reserve_web` / `reserve_phone` / `reserve_mail` | 真偽 / null | 予約方法（WEB / 電話 / メール） |
+| `capacity` | 数値 / null | 台数 |
+| `url` | 文字列 | 公式ポータル上の施設ページURL |
+| `checked` | 文字列 `YYYY-MM-DD` | 公式ポータルから情報を取得（確認）した日 |
+
+`checked` は、そのレコードを最後に公式ポータルから取得した日であり、施設側の情報が当日時点で正しいことを保証するものではありません。ポップアップには「情報確認日」として表示します。

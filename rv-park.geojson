@@ -1,0 +1,3099 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6147785,
+     36.3821154
+    ]
+   },
+   "properties": {
+    "id": 45,
+    "name": "RVパークあじがうら",
+    "prefecture": "茨城県",
+    "address": "茨城県ひたちなか市磯崎町4625-2",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/45",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1428808,
+     36.0541773
+    ]
+   },
+   "properties": {
+    "id": 48,
+    "name": "RVパークつくば",
+    "prefecture": "茨城県",
+    "address": "茨城県つくば市大角豆2012-678",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 6,
+    "url": "https://web.rv-park.jp/spaces/detail/48",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.98462855889304,
+     36.74867971156269
+    ]
+   },
+   "properties": {
+    "id": 90,
+    "name": "RVパーク　ランドポートAjigaura",
+    "prefecture": "茨城県",
+    "address": "茨城県ひたちなか市阿字ケ浦町434",
+    "fee_from": 4000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 21,
+    "url": "https://web.rv-park.jp/spaces/detail/90",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8930929,
+     36.0743958
+    ]
+   },
+   "properties": {
+    "id": 168,
+    "name": "RVパーク SUGAR BASE",
+    "prefecture": "茨城県",
+    "address": "茨城県坂東市弓田1826-2",
+    "fee_from": 5500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 10,
+    "url": "https://web.rv-park.jp/spaces/detail/168",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6404618,
+     36.8003261
+    ]
+   },
+   "properties": {
+    "id": 197,
+    "name": "RVパーク オートリゾートinはぎビレッジ",
+    "prefecture": "茨城県",
+    "address": "茨城県高萩市横川1534-3",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 40,
+    "url": "https://web.rv-park.jp/spaces/detail/197",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5783799,
+     36.1603144
+    ]
+   },
+   "properties": {
+    "id": 212,
+    "name": "RVパーク オートキャンプTR大竹",
+    "prefecture": "茨城県",
+    "address": "茨城県鉾田市大竹1327-4",
+    "fee_from": 6501,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/212",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5290856,
+     36.6719438
+    ]
+   },
+   "properties": {
+    "id": 238,
+    "name": "RVパーク 常陸太田FOREST AUTO CAMP",
+    "prefecture": "茨城県",
+    "address": "茨城県常陸太田市上深荻町",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 9,
+    "url": "https://web.rv-park.jp/spaces/detail/238",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.7625508,
+     36.80854739999999
+    ]
+   },
+   "properties": {
+    "id": 261,
+    "name": "RVパーク　グランピングヴィレッジIBARAKI",
+    "prefecture": "茨城県",
+    "address": "茨城県北茨城市磯原町磯原2547-3",
+    "fee_from": 2420,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/261",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4257235,
+     36.7701793
+    ]
+   },
+   "properties": {
+    "id": 269,
+    "name": "Fukuroda Forest RVパーク＆オートキャンプ場",
+    "prefecture": "茨城県",
+    "address": "茨城県久慈郡大子町小生瀬3964",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 19,
+    "url": "https://web.rv-park.jp/spaces/detail/269",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3355924,
+     36.0701708
+    ]
+   },
+   "properties": {
+    "id": 278,
+    "name": "RVパーク DEJIMAベース",
+    "prefecture": "茨城県",
+    "address": "茨城県かすみがうら市牛渡４０１９番地５",
+    "fee_from": 2750,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/278",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.478085,
+     36.6603206
+    ]
+   },
+   "properties": {
+    "id": 308,
+    "name": "天下野2区RVパーク捨吉",
+    "prefecture": "茨城県",
+    "address": "茨城県常陸太田市天下野町9034",
+    "fee_from": 2750,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/308",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4747808,
+     36.2472382
+    ]
+   },
+   "properties": {
+    "id": 329,
+    "name": "TSUKIMIDORI RVパーク 茨城",
+    "prefecture": "茨城県",
+    "address": "茨城県東茨城郡茨城町宮ケ崎1708-1",
+    "fee_from": 2200,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 29,
+    "url": "https://web.rv-park.jp/spaces/detail/329",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5343026380371,
+     36.11172173538806
+    ]
+   },
+   "properties": {
+    "id": 361,
+    "name": "KITAURA LAKESIDE RVパーク",
+    "prefecture": "茨城県",
+    "address": "茨城県鉾田市梶山2947",
+    "fee_from": 6501,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/361",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.40103110796508,
+     36.3812761799603
+    ]
+   },
+   "properties": {
+    "id": 371,
+    "name": "RVパーク オートキャンプTR大塚",
+    "prefecture": "茨城県",
+    "address": "茨城県水戸市大塚町1015-1",
+    "fee_from": 4500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 9,
+    "url": "https://web.rv-park.jp/spaces/detail/371",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.470612,
+     36.0008295
+    ]
+   },
+   "properties": {
+    "id": 380,
+    "name": "なめがたRVパーク マルベリー",
+    "prefecture": "茨城県",
+    "address": "茨城県行方市島並1351",
+    "fee_from": 2200,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 7,
+    "url": "https://web.rv-park.jp/spaces/detail/380",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9414559,
+     36.1959686
+    ]
+   },
+   "properties": {
+    "id": 484,
+    "name": "RVパーク　ビアスパークしもつま",
+    "prefecture": "茨城県",
+    "address": "茨城県下妻市長塚乙70-3",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 6,
+    "url": "https://web.rv-park.jp/spaces/detail/484",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0335526,
+     36.2880103
+    ]
+   },
+   "properties": {
+    "id": 530,
+    "name": "RVパーク 筑西",
+    "prefecture": "茨城県",
+    "address": "茨城県筑西市桑山1919",
+    "fee_from": 4000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 9,
+    "url": "https://web.rv-park.jp/spaces/detail/530",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.63242951296692,
+     36.03854138439767
+    ]
+   },
+   "properties": {
+    "id": 570,
+    "name": "RVパーク Surf&Turf MALIBU／サーフアンドターフマリブ",
+    "prefecture": "茨城県",
+    "address": "茨城県鹿嶋市角折2364‐25",
+    "fee_from": 9000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/570",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.73816014053344,
+     35.86754125445792
+    ]
+   },
+   "properties": {
+    "id": 633,
+    "name": "RVパーク日川浜",
+    "prefecture": "茨城県",
+    "address": "茨城県神栖市日川海岸砂間2036-79",
+    "fee_from": 6000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/633",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.55682118761905,
+     36.28830036356307
+    ]
+   },
+   "properties": {
+    "id": 650,
+    "name": "(テント設営不可)RVパークライト　貸切プライベートRVパーク場 スラックキャンプ 大洗BASE",
+    "prefecture": "茨城県",
+    "address": "茨城県東茨城郡大洗町成田町4355-2",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": true,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/650",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9544541,
+     35.9946171
+    ]
+   },
+   "properties": {
+    "id": 657,
+    "name": "HYGGE CAMP RVPARK",
+    "prefecture": "茨城県",
+    "address": "茨城県常総市内守谷町3312-1",
+    "fee_from": 2200,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 15,
+    "url": "https://web.rv-park.jp/spaces/detail/657",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.61702565343396,
+     36.38402046639806
+    ]
+   },
+   "properties": {
+    "id": 675,
+    "name": "RVパークA-VILLAGE",
+    "prefecture": "茨城県",
+    "address": "茨城県ひたちなか市阿字ケ浦町44-1",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 15,
+    "url": "https://web.rv-park.jp/spaces/detail/675",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6961843,
+     35.8544998
+    ]
+   },
+   "properties": {
+    "id": 695,
+    "name": "RVパーク　Water Garden Resort キャンプ＆マリーナ",
+    "prefecture": "茨城県",
+    "address": "茨城県神栖市日川3631-1ウォーターガーデンリゾート",
+    "fee_from": 7150,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/695",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.59648671877133,
+     36.2892651533833
+    ]
+   },
+   "properties": {
+    "id": 18,
+    "name": "RVパーク CD BASE SANO",
+    "prefecture": "栃木県",
+    "address": "栃木県佐野市馬門町1715",
+    "fee_from": 6187,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/18",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9300222,
+     37.0549521
+    ]
+   },
+   "properties": {
+    "id": 21,
+    "name": "RVパーク555幸乃湯",
+    "prefecture": "栃木県",
+    "address": "栃木県那須塩原市百村3536-1",
+    "fee_from": 2200,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 16,
+    "url": "https://web.rv-park.jp/spaces/detail/21",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8590661,
+     36.3513871
+    ]
+   },
+   "properties": {
+    "id": 123,
+    "name": "遊水園CampField",
+    "prefecture": "栃木県",
+    "address": "栃木県小山市鉢形８８５－１",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/123",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8217709,
+     36.5918354
+    ]
+   },
+   "properties": {
+    "id": 132,
+    "name": "RVパーク大谷",
+    "prefecture": "栃木県",
+    "address": "栃木県宇都宮市大谷町1312-6",
+    "fee_from": 3850,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 6,
+    "url": "https://web.rv-park.jp/spaces/detail/132",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.58499131481932,
+     36.3315885858554
+    ]
+   },
+   "properties": {
+    "id": 136,
+    "name": "DANRANアウトドアフィールド RVパーク",
+    "prefecture": "栃木県",
+    "address": "栃木県佐野市奈良渕町316",
+    "fee_from": 4000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/136",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6177882,
+     36.4885847
+    ]
+   },
+   "properties": {
+    "id": 226,
+    "name": "RVパーク トモさん",
+    "prefecture": "栃木県",
+    "address": "栃木県鹿沼市下永野1142",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/226",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.955736,
+     36.9429252
+    ]
+   },
+   "properties": {
+    "id": 248,
+    "name": "那須塩原ニワトコRVパーク",
+    "prefecture": "栃木県",
+    "address": "栃木県那須塩原市横林144-180",
+    "fee_from": null,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 0,
+    "url": "https://web.rv-park.jp/spaces/detail/248",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.01397716773678,
+     37.08326138677662
+    ]
+   },
+   "properties": {
+    "id": 317,
+    "name": "RVパーク 那須癒オート",
+    "prefecture": "栃木県",
+    "address": "栃木県那須郡那須町湯本新林350-5",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/317",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1741241,
+     36.7662253
+    ]
+   },
+   "properties": {
+    "id": 332,
+    "name": "RVパークみはらしの湯",
+    "prefecture": "栃木県",
+    "address": "栃木県那須郡那珂川町和見855",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 15,
+    "url": "https://web.rv-park.jp/spaces/detail/332",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82843848834324,
+     36.63425668204229
+    ]
+   },
+   "properties": {
+    "id": 406,
+    "name": "RVパーク 宇都宮ICくまくま",
+    "prefecture": "栃木県",
+    "address": "栃木県宇都宮市新里町丙357-14",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 7,
+    "url": "https://web.rv-park.jp/spaces/detail/406",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9673148,
+     36.8505662
+    ]
+   },
+   "properties": {
+    "id": 458,
+    "name": "RVパーク那須塩原エヅリン",
+    "prefecture": "栃木県",
+    "address": "栃木県那須塩原市一区町281-191",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/458",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.91895921639403,
+     36.79366352229116
+    ]
+   },
+   "properties": {
+    "id": 481,
+    "name": "城の湯ＲＶパーク",
+    "prefecture": "栃木県",
+    "address": "栃木県矢板市川崎反町393",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 8,
+    "url": "https://web.rv-park.jp/spaces/detail/481",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6181754211853,
+     36.84022959297958
+    ]
+   },
+   "properties": {
+    "id": 580,
+    "name": "RVパーク 大笹牧場",
+    "prefecture": "栃木県",
+    "address": "栃木県日光市瀬尾字大笹原3405",
+    "fee_from": 3900,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 12,
+    "url": "https://web.rv-park.jp/spaces/detail/580",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1435657,
+     36.7684272
+    ]
+   },
+   "properties": {
+    "id": 611,
+    "name": "NAKAGAWA GREENHILL",
+    "prefecture": "栃木県",
+    "address": "栃木県那須郡那珂川町小口1702",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 11,
+    "url": "https://web.rv-park.jp/spaces/detail/611",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7405594,
+     36.49401539999999
+    ]
+   },
+   "properties": {
+    "id": 682,
+    "name": "RVパーク鹿沼 Vamo Field -鹿陽の森-",
+    "prefecture": "栃木県",
+    "address": "栃木県鹿沼市磯町９２７",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/682",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.15200061077272,
+     37.07236020290102
+    ]
+   },
+   "properties": {
+    "id": 758,
+    "name": "RVパーク HABILE CAMP FOREST NASU",
+    "prefecture": "栃木県",
+    "address": "栃木県那須郡那須町豊原乙3223-1",
+    "fee_from": 4400,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/758",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2257067,
+     36.7729243
+    ]
+   },
+   "properties": {
+    "id": 3,
+    "name": "道の駅尾瀬かたしな",
+    "prefecture": "群馬県",
+    "address": "群馬県利根郡片品村鎌田3967-1",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/3",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2118068,
+     36.7153247
+    ]
+   },
+   "properties": {
+    "id": 28,
+    "name": "RVパーク 農産物直売所 尾瀬市場 利根町本店",
+    "prefecture": "群馬県",
+    "address": "群馬県沼田市利根町平川1113",
+    "fee_from": 1999,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 7,
+    "url": "https://web.rv-park.jp/spaces/detail/28",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.90792452513122,
+     36.69610336166669
+    ]
+   },
+   "properties": {
+    "id": 99,
+    "name": "RVパーク 道の駅たくみの里",
+    "prefecture": "群馬県",
+    "address": "群馬県利根郡みなかみ町須川847",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": true,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/99",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.06780270324097,
+     36.50826431458116
+    ]
+   },
+   "properties": {
+    "id": 152,
+    "name": "RVパーク 赤城 ときわぎの森キャンプ場",
+    "prefecture": "群馬県",
+    "address": "群馬県渋川市赤城町持柏木1000",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/152",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3598417,
+     36.3703025
+    ]
+   },
+   "properties": {
+    "id": 153,
+    "name": "RVパーク　ゆらぶ桐生店",
+    "prefecture": "群馬県",
+    "address": "群馬県桐生市広沢町6丁目320－1",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/153",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.92853191534425,
+     36.50139400283485
+    ]
+   },
+   "properties": {
+    "id": 154,
+    "name": "RVパーク伊香保温泉＋伊草酒店",
+    "prefecture": "群馬県",
+    "address": "群馬県渋川市伊香保町伊香保544-74",
+    "fee_from": 2750,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/154",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9679624,
+     36.8298506
+    ]
+   },
+   "properties": {
+    "id": 207,
+    "name": "谷川岳RVパーク",
+    "prefecture": "群馬県",
+    "address": "群馬県利根郡みなかみ町湯桧曽220",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/207",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.9596792,
+     36.4696738
+    ]
+   },
+   "properties": {
+    "id": 265,
+    "name": "RVパーク ドッグランWANport",
+    "prefecture": "群馬県",
+    "address": "群馬県北群馬郡吉岡町上野田2339-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/265",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0193681,
+     36.4778373
+    ]
+   },
+   "properties": {
+    "id": 314,
+    "name": "RVパーク 伊香保",
+    "prefecture": "群馬県",
+    "address": "群馬県渋川市中村755-1",
+    "fee_from": 2000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/314",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3790329,
+     36.3087759
+    ]
+   },
+   "properties": {
+    "id": 398,
+    "name": "RVパーク 熊野キャンプ太田",
+    "prefecture": "群馬県",
+    "address": "群馬県太田市熊野町39-34",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 10,
+    "url": "https://web.rv-park.jp/spaces/detail/398",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0346077,
+     36.6496883
+    ]
+   },
+   "properties": {
+    "id": 414,
+    "name": "RV park plus 沼田健康ランド",
+    "prefecture": "群馬県",
+    "address": "群馬県沼田市薄根町2825-2",
+    "fee_from": 2000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 12,
+    "url": "https://web.rv-park.jp/spaces/detail/414",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.8336932,
+     36.624371
+    ]
+   },
+   "properties": {
+    "id": 460,
+    "name": "RVパーク伊参（いさま）スタジオ公園",
+    "prefecture": "群馬県",
+    "address": "群馬県吾妻郡中之条町五反田3527-5",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/460",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     138.6267417,
+     36.5784047
+    ]
+   },
+   "properties": {
+    "id": 483,
+    "name": "RVパーク赤岩の里",
+    "prefecture": "群馬県",
+    "address": "群馬県吾妻郡中之条町赤岩195番地",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/483",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.03837820290218,
+     36.39619776064741
+    ]
+   },
+   "properties": {
+    "id": 506,
+    "name": "RVパーク GUNPAKU maebashi",
+    "prefecture": "群馬県",
+    "address": "群馬県前橋市問屋町2-8-16",
+    "fee_from": 33000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/506",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.1144798,
+     36.06546
+    ]
+   },
+   "properties": {
+    "id": 88,
+    "name": "RVパークヘリテイジ美の山",
+    "prefecture": "埼玉県",
+    "address": "埼玉県秩父郡皆野町皆野3415",
+    "fee_from": 3630,
+    "fee_text": "",
+    "power": false,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 10,
+    "url": "https://web.rv-park.jp/spaces/detail/88",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.33216436826172,
+     35.87077679337524
+    ]
+   },
+   "properties": {
+    "id": 122,
+    "name": "メッツァRVパーク",
+    "prefecture": "埼玉県",
+    "address": "埼玉県飯能市宮沢327-6 メッツァ",
+    "fee_from": 4000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 17,
+    "url": "https://web.rv-park.jp/spaces/detail/122",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5005624,
+     36.1308129
+    ]
+   },
+   "properties": {
+    "id": 217,
+    "name": "RVパーク 古代蓮の里",
+    "prefecture": "埼玉県",
+    "address": "埼玉県行田市小針2375-1 古代蓮の里 古代蓮会館",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/217",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2711336,
+     36.1585948
+    ]
+   },
+   "properties": {
+    "id": 379,
+    "name": "RVパーク 深谷花園温泉 花湯の森",
+    "prefecture": "埼玉県",
+    "address": "埼玉県深谷市人見888",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/379",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3402932,
+     36.0933108
+    ]
+   },
+   "properties": {
+    "id": 403,
+    "name": "RVパーク ヘリテイジ リゾート",
+    "prefecture": "埼玉県",
+    "address": "埼玉県熊谷市小江川228",
+    "fee_from": 5000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/403",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.442263,
+     36.0576616
+    ]
+   },
+   "properties": {
+    "id": 533,
+    "name": "八丁湖公園 RVパーク",
+    "prefecture": "埼玉県",
+    "address": "埼玉県比企郡吉見町黒岩583",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/533",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0743412,
+     36.0030605
+    ]
+   },
+   "properties": {
+    "id": 614,
+    "name": "CONTRADD（コントラッド）秩父公園橋 RVパーク",
+    "prefecture": "埼玉県",
+    "address": "埼玉県秩父市中村町4丁目5-36",
+    "fee_from": 5500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/614",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0983811607826,
+     36.07615964657946
+    ]
+   },
+   "properties": {
+    "id": 704,
+    "name": "コンビニＲＶパーク ローソン秩父皆野北（ちちぶみなのきた）店",
+    "prefecture": "埼玉県",
+    "address": "埼玉県秩父郡皆野町皆野2084",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/704",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0901596,
+     36.0375055
+    ]
+   },
+   "properties": {
+    "id": 705,
+    "name": "コンビニＲＶパーク ローソン秩父下寺尾（ちちぶしもてらお）店",
+    "prefecture": "埼玉県",
+    "address": "埼玉県秩父市寺尾897-4",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/705",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.33598379510653,
+     35.84731174104299
+    ]
+   },
+   "properties": {
+    "id": 706,
+    "name": "コンビニＲＶパーク ローソン飯能双柳六道（はんのうなみやなぎろくどう）店",
+    "prefecture": "埼玉県",
+    "address": "埼玉県飯能市双柳760-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/706",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.4181575,
+     35.87357430000001
+    ]
+   },
+   "properties": {
+    "id": 708,
+    "name": "コンビニＲＶパーク ローソン狭山上奥富（さやまかみおくとみ）店",
+    "prefecture": "埼玉県",
+    "address": "埼玉県狭山市上奥富747",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/708",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.52203045648346,
+     35.93330093698919
+    ]
+   },
+   "properties": {
+    "id": 709,
+    "name": "コンビニＲＶパーク ローソン川越鴨田（かわごえかもだ）店",
+    "prefecture": "埼玉県",
+    "address": "埼玉県川越市鴨田1343-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/709",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7434008,
+     35.955935
+    ]
+   },
+   "properties": {
+    "id": 753,
+    "name": "RVパーク　かすかべ湯元温泉",
+    "prefecture": "埼玉県",
+    "address": "埼玉県春日部市下大増新田53-1",
+    "fee_from": 5500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/753",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.26768151957398,
+     35.15816478763856
+    ]
+   },
+   "properties": {
+    "id": 29,
+    "name": "RVパーク 214KATSUURA",
+    "prefecture": "千葉県",
+    "address": "千葉県勝浦市守谷1516-1",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 11,
+    "url": "https://web.rv-park.jp/spaces/detail/29",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.07632998360594,
+     35.42800128866658
+    ]
+   },
+   "properties": {
+    "id": 53,
+    "name": "RVパーク袖ヶ浦オートキャンプ",
+    "prefecture": "千葉県",
+    "address": "千葉県袖ケ浦市川原井1851-2",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 8,
+    "url": "https://web.rv-park.jp/spaces/detail/53",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1358691,
+     35.2169778
+    ]
+   },
+   "properties": {
+    "id": 135,
+    "name": "RVパーク七里川",
+    "prefecture": "千葉県",
+    "address": "千葉県君津市黄和田畑920",
+    "fee_from": 2200,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 23,
+    "url": "https://web.rv-park.jp/spaces/detail/135",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8436627,
+     35.0321147
+    ]
+   },
+   "properties": {
+    "id": 176,
+    "name": "RVパーク たてやま倶楽部",
+    "prefecture": "千葉県",
+    "address": "千葉県館山市船形777",
+    "fee_from": 4400,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/176",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8437294,
+     35.1435183
+    ]
+   },
+   "properties": {
+    "id": 244,
+    "name": "都市交流施設・道の駅保田小附属ようちえん　RVパーク",
+    "prefecture": "千葉県",
+    "address": "千葉県安房郡鋸南町保田724",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/244",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8588901102814,
+     35.00673494840108
+    ]
+   },
+   "properties": {
+    "id": 251,
+    "name": "RVパーク OCEAN FRONT TATEYAMA",
+    "prefecture": "千葉県",
+    "address": "千葉県館山市八幡小松原821-11",
+    "fee_from": 4290,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/251",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9274144,
+     35.313729
+    ]
+   },
+   "properties": {
+    "id": 288,
+    "name": "RVパーク BBQ OASIS",
+    "prefecture": "千葉県",
+    "address": "千葉県君津市外箕輪175-1",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 7,
+    "url": "https://web.rv-park.jp/spaces/detail/288",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.82874112390786,
+     35.31798980080296
+    ]
+   },
+   "properties": {
+    "id": 289,
+    "name": "RVパークライト Ema",
+    "prefecture": "千葉県",
+    "address": "千葉県富津市新井851-6",
+    "fee_from": 3300,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/289",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9922246,
+     35.8906747
+    ]
+   },
+   "properties": {
+    "id": 313,
+    "name": "RVパーク Wonderful Garden 柏",
+    "prefecture": "千葉県",
+    "address": "千葉県柏市布施736",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/313",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3811041,
+     35.3897778
+    ]
+   },
+   "properties": {
+    "id": 321,
+    "name": "RVパーク SecretBase・CampMellow",
+    "prefecture": "千葉県",
+    "address": "千葉県長生郡長生村一松乙1425-1",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/321",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5013143,
+     35.6022739
+    ]
+   },
+   "properties": {
+    "id": 342,
+    "name": "RVパークはすぬま",
+    "prefecture": "千葉県",
+    "address": "千葉県山武市蓮沼ハ4832番地3",
+    "fee_from": 3050,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 6,
+    "url": "https://web.rv-park.jp/spaces/detail/342",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3813055,
+     35.3426656
+    ]
+   },
+   "properties": {
+    "id": 366,
+    "name": "コンビニRVパーク ローソン 一宮東浪見（いちのみやとらみ）店",
+    "prefecture": "千葉県",
+    "address": "千葉県長生郡一宮町東浪見562",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/366",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8864701,
+     35.2355282
+    ]
+   },
+   "properties": {
+    "id": 368,
+    "name": "コンビニRVパーク ローソン 富津湊（ふっつみなと）店",
+    "prefecture": "千葉県",
+    "address": "千葉県富津市湊1238-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/368",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8518384,
+     35.0362533
+    ]
+   },
+   "properties": {
+    "id": 369,
+    "name": "コンビニRVパーク ローソン 富浦インター（とみうらインター）店",
+    "prefecture": "千葉県",
+    "address": "千葉県南房総市富浦町福澤873",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/369",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.1940496,
+     35.1268914
+    ]
+   },
+   "properties": {
+    "id": 370,
+    "name": "コンビニRVパーク ローソン 天津小湊（あまつこみなと）店",
+    "prefecture": "千葉県",
+    "address": "千葉県鴨川市内浦1909",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/370",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8482078,
+     35.0989781
+    ]
+   },
+   "properties": {
+    "id": 382,
+    "name": "キャラバン・RVパーク NOMAD IWAI",
+    "prefecture": "千葉県",
+    "address": "千葉県南房総市久枝3-6",
+    "fee_from": 4400,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 6,
+    "url": "https://web.rv-park.jp/spaces/detail/382",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8550766,
+     35.021199
+    ]
+   },
+   "properties": {
+    "id": 405,
+    "name": "CAMPGROUND BREEZE TATEYAMA",
+    "prefecture": "千葉県",
+    "address": "千葉県館山市那古1672-6",
+    "fee_from": 4400,
+    "fee_text": "",
+    "power": false,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/405",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2910232,
+     35.5665702
+    ]
+   },
+   "properties": {
+    "id": 411,
+    "name": "RVパークGREENBASE東金ジャンボブルーベリー店",
+    "prefecture": "千葉県",
+    "address": "千葉県東金市山田1182-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/411",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.5175749,
+     35.7700377
+    ]
+   },
+   "properties": {
+    "id": 425,
+    "name": "TACO GLAMP THE MEXICO",
+    "prefecture": "千葉県",
+    "address": "千葉県香取郡多古町南玉造162",
+    "fee_from": 15000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/425",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8775374,
+     34.9063535
+    ]
+   },
+   "properties": {
+    "id": 452,
+    "name": "RVパーク南房総・白浜",
+    "prefecture": "千葉県",
+    "address": "千葉県南房総市白浜町滝口9240番地",
+    "fee_from": 2550,
+    "fee_text": "■外部電源使用　　2,550円／1泊\n■外部電源不使用　1,530円／1泊\n※24時間までの料金です。\n※途中出入り可",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/452",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7942761,
+     34.9716595
+    ]
+   },
+   "properties": {
+    "id": 524,
+    "name": "RVパーク DOG KENNEL",
+    "prefecture": "千葉県",
+    "address": "千葉県館山市見物(ケンブツ)744-1",
+    "fee_from": 4000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 11,
+    "url": "https://web.rv-park.jp/spaces/detail/524",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3618739,
+     35.1922121
+    ]
+   },
+   "properties": {
+    "id": 527,
+    "name": "コンビニRVパーク ローソン 御宿新町（おんじゅくしんまち）店",
+    "prefecture": "千葉県",
+    "address": "千葉県夷隅郡御宿町新町417-19",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/527",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.262204,
+     35.1383838
+    ]
+   },
+   "properties": {
+    "id": 544,
+    "name": "RVパーク 守谷海水浴場大駐車場",
+    "prefecture": "千葉県",
+    "address": "千葉県勝浦市守谷764",
+    "fee_from": 4400,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 10,
+    "url": "https://web.rv-park.jp/spaces/detail/544",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0233974,
+     35.1310912
+    ]
+   },
+   "properties": {
+    "id": 577,
+    "name": "RVパーク 寿萬亀",
+    "prefecture": "千葉県",
+    "address": "千葉県鴨川市仲329",
+    "fee_from": 4290,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 10,
+    "url": "https://web.rv-park.jp/spaces/detail/577",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.27710682282333,
+     35.62815282900058
+    ]
+   },
+   "properties": {
+    "id": 595,
+    "name": "RVパーク 八街 OYR LAND（オオヤルランド）",
+    "prefecture": "千葉県",
+    "address": "千葉県八街市大谷流804‐4",
+    "fee_from": 4400,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 7,
+    "url": "https://web.rv-park.jp/spaces/detail/595",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3721589,
+     35.2263587
+    ]
+   },
+   "properties": {
+    "id": 615,
+    "name": "RVパーク ISUMI Glanping Resort & Spa SOLAS",
+    "prefecture": "千葉県",
+    "address": "千葉県いすみ市釈迦谷1610-1",
+    "fee_from": 8800,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/615",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3921455,
+     35.4111066
+    ]
+   },
+   "properties": {
+    "id": 616,
+    "name": "RVパーク Ichinomiya Seaside ☆ Mark Base",
+    "prefecture": "千葉県",
+    "address": "千葉県長生郡長生村一松戊3454-154",
+    "fee_from": 3800,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/616",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.40305550664598,
+     35.31116957902658
+    ]
+   },
+   "properties": {
+    "id": 623,
+    "name": "RVパーク ソルヴェテリア プライア",
+    "prefecture": "千葉県",
+    "address": "千葉県いすみ市岬町和泉2129",
+    "fee_from": 4500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/623",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3188722079346,
+     35.64234422398095
+    ]
+   },
+   "properties": {
+    "id": 637,
+    "name": "RVパークYACHIMATA",
+    "prefecture": "千葉県",
+    "address": "千葉県八街市八街ほ1035-165",
+    "fee_from": 3500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 7,
+    "url": "https://web.rv-park.jp/spaces/detail/637",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.2979919,
+     35.2808624
+    ]
+   },
+   "properties": {
+    "id": 685,
+    "name": "RVパーク NANSOCAMP",
+    "prefecture": "千葉県",
+    "address": "千葉県いすみ市引田118",
+    "fee_from": 3850,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/685",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3836565,
+     35.8069766
+    ]
+   },
+   "properties": {
+    "id": 697,
+    "name": "コンビニRVパーク ローソン成田十余三西（なりたとよみにし）店",
+    "prefecture": "千葉県",
+    "address": "千葉県成田市十余三128-14",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/697",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3929883,
+     35.5958595
+    ]
+   },
+   "properties": {
+    "id": 698,
+    "name": "コンビニＲＶパーク ローソン成東西（なるとうにし）店",
+    "prefecture": "千葉県",
+    "address": "千葉県山武市成東2147-7",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/698",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.118946,
+     35.4279766
+    ]
+   },
+   "properties": {
+    "id": 699,
+    "name": "コンビニＲＶパーク ローソン市原馬立（いちはらうまだて）店",
+    "prefecture": "千葉県",
+    "address": "千葉県市原市馬立字下沢2034-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/699",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0575338,
+     35.3882324
+    ]
+   },
+   "properties": {
+    "id": 700,
+    "name": "コンビニＲＶパーク ローソン袖ヶ浦三箇（そでがうらさんが）店",
+    "prefecture": "千葉県",
+    "address": "千葉県袖ケ浦市三箇1976",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/700",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0555484,
+     35.3297286
+    ]
+   },
+   "properties": {
+    "id": 701,
+    "name": "コンビニＲＶパーク ローソン君津末吉（きみつすえよし）店",
+    "prefecture": "千葉県",
+    "address": "千葉県君津市末吉222-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/701",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8648459,
+     35.0250437
+    ]
+   },
+   "properties": {
+    "id": 702,
+    "name": "コンビニＲＶパーク ローソン館山１２７号バイパス店（たてやま１２７ごうばいぱす）店",
+    "prefecture": "千葉県",
+    "address": "千葉県館山市那古387-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/702",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0511515,
+     35.2793063
+    ]
+   },
+   "properties": {
+    "id": 729,
+    "name": "RVパーク ドッグラン＆オートキャンプ LOHAS PARK",
+    "prefecture": "千葉県",
+    "address": "千葉県君津市山滝野1028",
+    "fee_from": 2200,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 11,
+    "url": "https://web.rv-park.jp/spaces/detail/729",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.3922167,
+     35.4250995
+    ]
+   },
+   "properties": {
+    "id": 739,
+    "name": "Wellnessville RV Park",
+    "prefecture": "千葉県",
+    "address": "千葉県長生郡白子町幸治3030-22",
+    "fee_from": 6600,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/739",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4078436,
+     35.3065485
+    ]
+   },
+   "properties": {
+    "id": 757,
+    "name": "RV-PARK Nomad-ISUMI-",
+    "prefecture": "千葉県",
+    "address": "千葉県いすみ市岬町和泉3445-1",
+    "fee_from": 11000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/757",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8298526,
+     35.7172489
+    ]
+   },
+   "properties": {
+    "id": 52,
+    "name": "RVパーク東京・東墨田",
+    "prefecture": "東京都",
+    "address": "東京都墨田区東墨田1-2-14",
+    "fee_from": 5000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/52",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8002942,
+     35.6422646
+    ]
+   },
+   "properties": {
+    "id": 798,
+    "name": "ローソン　江東東雲（こうとうしののめ）店",
+    "prefecture": "東京都",
+    "address": "東京都江東区東雲2-3-22",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/798",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.5545192,
+     35.7087849
+    ]
+   },
+   "properties": {
+    "id": 818,
+    "name": "RVパーク 39RVP",
+    "prefecture": "東京都",
+    "address": "東京都武蔵野市西久保2-32-5プリムヴェール",
+    "fee_from": 6600,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/818",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6027874,
+     35.2664517
+    ]
+   },
+   "properties": {
+    "id": 6,
+    "name": "RVパークライト スターフォレストキャンプ葉山",
+    "prefecture": "神奈川県",
+    "address": "神奈川県三浦郡葉山町上山口1431-1",
+    "fee_from": 6600,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 8,
+    "url": "https://web.rv-park.jp/spaces/detail/6",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2839945,
+     35.5339656
+    ]
+   },
+   "properties": {
+    "id": 26,
+    "name": "RVパーク中津川",
+    "prefecture": "神奈川県",
+    "address": "神奈川県愛甲郡愛川町半原125-1",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 5,
+    "url": "https://web.rv-park.jp/spaces/detail/26",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6287526486877,
+     35.1962189543536
+    ]
+   },
+   "properties": {
+    "id": 50,
+    "name": "RVパークみうら",
+    "prefecture": "神奈川県",
+    "address": "神奈川県三浦市初声町和田1703-1",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": false,
+    "reserve_web": false,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 3,
+    "url": "https://web.rv-park.jp/spaces/detail/50",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3002455,
+     35.3812826
+    ]
+   },
+   "properties": {
+    "id": 130,
+    "name": "杉山つつじ園RVパーク",
+    "prefecture": "神奈川県",
+    "address": "神奈川県伊勢原市三ノ宮1-4",
+    "fee_from": 3850,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": true,
+    "capacity": 6,
+    "url": "https://web.rv-park.jp/spaces/detail/130",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.3782371,
+     35.4364253
+    ]
+   },
+   "properties": {
+    "id": 315,
+    "name": "RVパーク WEINS PARK U-BASE CAMP",
+    "prefecture": "神奈川県",
+    "address": "神奈川県海老名市中新田3290-1",
+    "fee_from": 6501,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 4,
+    "url": "https://web.rv-park.jp/spaces/detail/315",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0791865,
+     35.313858
+    ]
+   },
+   "properties": {
+    "id": 543,
+    "name": "RVパーク 丸太の森",
+    "prefecture": "神奈川県",
+    "address": "神奈川県南足柄市広町1504",
+    "fee_from": 4400,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": false,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/543",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.0008904,
+     35.2386166
+    ]
+   },
+   "properties": {
+    "id": 557,
+    "name": "RVパーク HESTA箱根",
+    "prefecture": "神奈川県",
+    "address": "神奈川県足柄下郡箱根町元箱根159-205",
+    "fee_from": 3000,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": true,
+    "reserve_mail": false,
+    "capacity": 2,
+    "url": "https://web.rv-park.jp/spaces/detail/557",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.1345664,
+     35.2905224
+    ]
+   },
+   "properties": {
+    "id": 778,
+    "name": "コンビニRVパーク ローソン小田原北ノ窪（おだわらきたのくぼ）店",
+    "prefecture": "神奈川県",
+    "address": "神奈川県小田原市北ノ窪381-1",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/778",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.433186,
+     35.3750273
+    ]
+   },
+   "properties": {
+    "id": 779,
+    "name": "コンビニRVパーク ローソン藤沢遠藤矢向（ふじさわえんどうやむかい）店",
+    "prefecture": "神奈川県",
+    "address": "神奈川県藤沢市遠藤871",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/779",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.1567103,
+     35.3295871
+    ]
+   },
+   "properties": {
+    "id": 793,
+    "name": "コンビニRVパーク 　　ローソン　大井町金子（おおいまちかねこ）店",
+    "prefecture": "神奈川県",
+    "address": "神奈川県足柄上郡大井町金子1766-3",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/793",
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.2068791,
+     35.2794247
+    ]
+   },
+   "properties": {
+    "id": 794,
+    "name": "コンビニRVパーク 　ローソン　小田原国府津二丁目（おだわらこうずにちょうめ）店",
+    "prefecture": "神奈川県",
+    "address": "神奈川県小田原市国府津2-2-28",
+    "fee_from": 2500,
+    "fee_text": "",
+    "power": true,
+    "trash": true,
+    "reserve_web": true,
+    "reserve_phone": false,
+    "reserve_mail": false,
+    "capacity": 1,
+    "url": "https://web.rv-park.jp/spaces/detail/794",
+    "checked": "2026-12-12"
+   }
+  }
+ ]
+}
